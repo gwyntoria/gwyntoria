@@ -24,11 +24,11 @@
 ### 沉思录
 
 <!-- MEDITATIONS:START -->
+- [《AI 只是改变了生产力，但没有改变生产关系》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485703&idx=1&sn=7e918e811b4e2e7bd63265e10e08e056&chksm=fd2d343eca5abd28735c8afcdc0dad654ddc07e3e440e676813ef38b0ecfde451bda20a16397)
 - [《我说我是 P 人》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485642&idx=1&sn=1f26add84fd1e328660f06b0952d557f&chksm=fd2d35f3ca5abce5ee18bf0c7022face4380d460b13ab805c2ffba310c9b90112705e2077a11)
 - [《哪家 AI 最好用对我来说不重要》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485638&idx=1&sn=25e758af4920fbc04794145cd31f76e2&chksm=fd2d35ffca5abce90468336c81fea75cd296a9f127e35e0e140c8c95ad7952f45b6a1cddfc6b)
 - [《《Silksong》：母性缔造的悲剧与救赎》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485339&idx=1&sn=2a4d2075dd1e69d7f825fd465040dd54&chksm=fd2d3aa2ca5ab3b46562f56b20d0b30c5952f9887c202683ed2d4953bb8e43df6814bf02abd0)
 - [《为什么会沉溺爽文：公力救济的缺失与私力救济的幻想》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485298&idx=1&sn=d08cde76242778c3b61f1c1cffd85a6f&chksm=fd2d3a4bca5ab35d632c14a4facaa1445baf6953ee38518deeeac19cd460372ef8a1d46d5350)
-- [《重建金雀花王朝：「政治」、「权力」、「家族」》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485226&idx=1&sn=f366daae6f03895ad51d6df76d7aaa3b&chksm=fd2d3a13ca5ab305a48ede08e9ba588c2b1b04b6e9b56bbbde8ad51160d7b43f5e75aca03f04)
 <!-- MEDITATIONS:END -->
 
 ### 年度书单
