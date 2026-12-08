@@ -34,11 +34,11 @@
 ### 年度书单
 
 <!-- ANNUAL_BOOK_LIST:START -->
+- [《2026 年度书单》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485741&idx=1&sn=9b8996f218e9bb8011917d59ecfc70c7&chksm=fd2d3414ca5abd02a739f92da860c49b0d684eb13f974bcb1e63957d2cc534698b2dcaec85a8)
 - [《2025年度书单》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485530&idx=1&sn=b57492d25d5f9b69d9eae7e8bd74d926&chksm=fd2d3563ca5abc752a9cc91e7a42118ecd31efb080a326d62ff5b86580ec3750ab7ca04bbba0)
 - [《关于《2024年度书单》被删》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485218&idx=1&sn=f7c6799cc6fae0ff1aafaf02bc629775&chksm=fd2d3a1bca5ab30d0acda21af0886478fd016157eaa92cd24073a38ea4dde99cd9e888cd54c6)
 - [《2024年度书单(v1.1)》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485212&idx=1&sn=cff9d5bd47bdc4ad4c1ffd96dbd14a37&chksm=fd2d3a25ca5ab33316e6446b3d87eebe184e0b88eed8d2dfccfffd0569cc196ca491ecf336d6)
 - [《2023年度书单》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247484804&idx=1&sn=db7cccfe92b0076018d73897038249d6&chksm=fd2d38bdca5ab1abec900c758f3e0792ba4dd026eb9c6cb9d1b2972021b3b70b742ec1eda912)
-- [《2022年度书单》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247484643&idx=1&sn=59e21b48bb02eed65cf3cc82329d29ac&chksm=fd2d39daca5ab0cc92f27f9b59185b862a140cdd5e7fa9ded7a9b3859db5b863775998a5a413)
 <!-- ANNUAL_BOOK_LIST:END -->
 
 ### 历史笔记
