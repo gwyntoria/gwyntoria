@@ -3,10 +3,9 @@
 ## Hello World
 
 - I'm Gwyntoria
-- Embedded Software Engineer
-- System Architecture Engineer
 - Poet
 - Photographer
+- Programer
 - Weixin Official Account: gwyn_space(翻香令)
 
 ## Recent Writing
