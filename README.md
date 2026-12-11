@@ -11,17 +11,8 @@
 
 ## Recent Writing
 
-### 无谓诗
-
-<!-- POINTLESS_POETRY:START -->
-- [《无谓诗（第 42 期）》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485664&idx=1&sn=9b5ee7b4c9b4d9236d27a3ebe7f1a37a&chksm=fd2d35d9ca5abccf467e5b4ab2ca78d656594932d26b3603a4977edd5788d32a68d26410c88b)
-- [《无谓诗（第41期）》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485581&idx=1&sn=67e07de8ad8aaea9fdbd4f87bdc0d543&chksm=fd2d35b4ca5abca2e0d21d7ccee0e092802ad1e8637950d832117d428c71a892f96aee090c28)
-- [《无谓诗（第40期）》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485573&idx=1&sn=ceea538895f8fdc55a1b85cda7f3300c&chksm=fd2d35bcca5abcaa3c1bec1e2c37fd738e6c8adb89dceb2242458c34324da939ae40dc597e46)
-- [《无谓诗（第39期）》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485561&idx=1&sn=784591acd46abf2f6b3798637e7b2b00&chksm=fd2d3540ca5abc569e05d1f9d7929ee565cdbb2bd50ce853b1e0bcd397a2477502da5af6c769)
-- [《无谓诗（第38期）》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485534&idx=1&sn=6ade20aca3fc1801ccd26d2a44994159&chksm=fd2d3567ca5abc71863734c6fa2b109f9d43586eacb16b4699a31f49c7a1c61aa4e1c5799a3a)
-<!-- POINTLESS_POETRY:END -->
-
-### 沉思录
+<details open>
+<summary>沉思录</summary>
 
 <!-- MEDITATIONS:START -->
 - [《AI 只是改变了生产力，但没有改变生产关系》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485703&idx=1&sn=7e918e811b4e2e7bd63265e10e08e056&chksm=fd2d343eca5abd28735c8afcdc0dad654ddc07e3e440e676813ef38b0ecfde451bda20a16397)
@@ -31,7 +22,23 @@
 - [《为什么会沉溺爽文：公力救济的缺失与私力救济的幻想》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485298&idx=1&sn=d08cde76242778c3b61f1c1cffd85a6f&chksm=fd2d3a4bca5ab35d632c14a4facaa1445baf6953ee38518deeeac19cd460372ef8a1d46d5350)
 <!-- MEDITATIONS:END -->
 
-### 年度书单
+</details>
+
+<details>
+<summary>无谓诗</summary>
+
+<!-- POINTLESS_POETRY:START -->
+- [《无谓诗（第 42 期）》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485664&idx=1&sn=9b5ee7b4c9b4d9236d27a3ebe7f1a37a&chksm=fd2d35d9ca5abccf467e5b4ab2ca78d656594932d26b3603a4977edd5788d32a68d26410c88b)
+- [《无谓诗（第41期）》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485581&idx=1&sn=67e07de8ad8aaea9fdbd4f87bdc0d543&chksm=fd2d35b4ca5abca2e0d21d7ccee0e092802ad1e8637950d832117d428c71a892f96aee090c28)
+- [《无谓诗（第40期）》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485573&idx=1&sn=ceea538895f8fdc55a1b85cda7f3300c&chksm=fd2d35bcca5abcaa3c1bec1e2c37fd738e6c8adb89dceb2242458c34324da939ae40dc597e46)
+- [《无谓诗（第39期）》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485561&idx=1&sn=784591acd46abf2f6b3798637e7b2b00&chksm=fd2d3540ca5abc569e05d1f9d7929ee565cdbb2bd50ce853b1e0bcd397a2477502da5af6c769)
+- [《无谓诗（第38期）》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485534&idx=1&sn=6ade20aca3fc1801ccd26d2a44994159&chksm=fd2d3567ca5abc71863734c6fa2b109f9d43586eacb16b4699a31f49c7a1c61aa4e1c5799a3a)
+<!-- POINTLESS_POETRY:END -->
+
+</details>
+
+<details>
+<summary>年度书单</summary>
 
 <!-- ANNUAL_BOOK_LIST:START -->
 - [《2026 年度书单》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485741&idx=1&sn=9b8996f218e9bb8011917d59ecfc70c7&chksm=fd2d3414ca5abd02a739f92da860c49b0d684eb13f974bcb1e63957d2cc534698b2dcaec85a8)
@@ -41,7 +48,10 @@
 - [《2023年度书单》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247484804&idx=1&sn=db7cccfe92b0076018d73897038249d6&chksm=fd2d38bdca5ab1abec900c758f3e0792ba4dd026eb9c6cb9d1b2972021b3b70b742ec1eda912)
 <!-- ANNUAL_BOOK_LIST:END -->
 
-### 历史笔记
+</details>
+
+<details>
+<summary>历史笔记</summary>
 
 - 英国史专栏第 5 期：[《金雀花王朝的终结：玫瑰战争始末》](https://mp.weixin.qq.com/s/a7ha2TGQkZTK3r1bdJ9oPQ)
 - 英国史专栏第 4 期：[《金雀花王朝的兴衰》](https://mp.weixin.qq.com/s/E1jHJPhuY9KKrVR93y_y9A)
@@ -49,9 +59,14 @@
 - 英国史专栏第 2 期：[《丹麦人和诺曼人征服下的英格兰》](https://mp.weixin.qq.com/s/CLGPnxQgUbmmXwfuidzICw)
 - 英国史专栏第 1 期：[《英格兰的诞生》](https://mp.weixin.qq.com/s/PlmFszptlT8HhneLIS4ODg)
 
-### 闻言录
+</details>
+
+<details>
+<summary>闻言录</summary>
 
 - 「闻言录」第 1 期： [《对话胡欣：自由且自信的灵魂》](https://mp.weixin.qq.com/s/haRxjsSvE8bgMVcrAcjmig)
+
+</details>
 
 ---
 
