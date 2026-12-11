@@ -15,11 +15,11 @@
 <summary>沉思录</summary>
 
 <!-- MEDITATIONS:START -->
+- [《关于我用 Gemini 写年度书单被 GPT 百分百揪出这件事》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485753&idx=1&sn=838934bd683d88d92c64f81348e2e380&chksm=fd2d3400ca5abd16dd187975b6a7a11c3f3f9eda94dadb192130f95c0eaa41bbcbeffbf7dbfe)
 - [《AI 只是改变了生产力，但没有改变生产关系》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485703&idx=1&sn=7e918e811b4e2e7bd63265e10e08e056&chksm=fd2d343eca5abd28735c8afcdc0dad654ddc07e3e440e676813ef38b0ecfde451bda20a16397)
 - [《我说我是 P 人》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485642&idx=1&sn=1f26add84fd1e328660f06b0952d557f&chksm=fd2d35f3ca5abce5ee18bf0c7022face4380d460b13ab805c2ffba310c9b90112705e2077a11)
 - [《哪家 AI 最好用对我来说不重要》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485638&idx=1&sn=25e758af4920fbc04794145cd31f76e2&chksm=fd2d35ffca5abce90468336c81fea75cd296a9f127e35e0e140c8c95ad7952f45b6a1cddfc6b)
 - [《《Silksong》：母性缔造的悲剧与救赎》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485339&idx=1&sn=2a4d2075dd1e69d7f825fd465040dd54&chksm=fd2d3aa2ca5ab3b46562f56b20d0b30c5952f9887c202683ed2d4953bb8e43df6814bf02abd0)
-- [《为什么会沉溺爽文：公力救济的缺失与私力救济的幻想》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485298&idx=1&sn=d08cde76242778c3b61f1c1cffd85a6f&chksm=fd2d3a4bca5ab35d632c14a4facaa1445baf6953ee38518deeeac19cd460372ef8a1d46d5350)
 <!-- MEDITATIONS:END -->
 
 </details>
@@ -28,11 +28,11 @@
 <summary>无谓诗</summary>
 
 <!-- POINTLESS_POETRY:START -->
+- [《无谓诗（第 43 期）》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485757&idx=1&sn=9f85ddc4e2f142111b4ea87926f4ad8c&chksm=fd2d3404ca5abd12f7efc581363938dd0770c2e8929c49a293e9db4dfd6e1de0ed7fd4e24aa4)
 - [《无谓诗（第 42 期）》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485664&idx=1&sn=9b5ee7b4c9b4d9236d27a3ebe7f1a37a&chksm=fd2d35d9ca5abccf467e5b4ab2ca78d656594932d26b3603a4977edd5788d32a68d26410c88b)
 - [《无谓诗（第41期）》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485581&idx=1&sn=67e07de8ad8aaea9fdbd4f87bdc0d543&chksm=fd2d35b4ca5abca2e0d21d7ccee0e092802ad1e8637950d832117d428c71a892f96aee090c28)
 - [《无谓诗（第40期）》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485573&idx=1&sn=ceea538895f8fdc55a1b85cda7f3300c&chksm=fd2d35bcca5abcaa3c1bec1e2c37fd738e6c8adb89dceb2242458c34324da939ae40dc597e46)
 - [《无谓诗（第39期）》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485561&idx=1&sn=784591acd46abf2f6b3798637e7b2b00&chksm=fd2d3540ca5abc569e05d1f9d7929ee565cdbb2bd50ce853b1e0bcd397a2477502da5af6c769)
-- [《无谓诗（第38期）》](https://mp.weixin.qq.com/s?__biz=MzU3NDgyNzYwNg==&mid=2247485534&idx=1&sn=6ade20aca3fc1801ccd26d2a44994159&chksm=fd2d3567ca5abc71863734c6fa2b109f9d43586eacb16b4699a31f49c7a1c61aa4e1c5799a3a)
 <!-- POINTLESS_POETRY:END -->
 
 </details>
