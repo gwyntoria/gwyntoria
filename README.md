@@ -52,11 +52,11 @@
 <details>
 <summary>历史笔记</summary>
 
-- 英国史专栏第 5 期：[《金雀花王朝的终结：玫瑰战争始末》](https://mp.weixin.qq.com/s/a7ha2TGQkZTK3r1bdJ9oPQ)
-- 英国史专栏第 4 期：[《金雀花王朝的兴衰》](https://mp.weixin.qq.com/s/E1jHJPhuY9KKrVR93y_y9A)
-- 英国史专栏第 3 期：[《英国法治传统与议会制度的演进》](https://mp.weixin.qq.com/s/OT-csxlZ8dtMM_SbOvtrfQ)
-- 英国史专栏第 2 期：[《丹麦人和诺曼人征服下的英格兰》](https://mp.weixin.qq.com/s/CLGPnxQgUbmmXwfuidzICw)
-- 英国史专栏第 1 期：[《英格兰的诞生》](https://mp.weixin.qq.com/s/PlmFszptlT8HhneLIS4ODg)
+- 英国史第 5 期：[《金雀花王朝的终结：玫瑰战争始末》](https://mp.weixin.qq.com/s/a7ha2TGQkZTK3r1bdJ9oPQ)
+- 英国史第 4 期：[《金雀花王朝的兴衰》](https://mp.weixin.qq.com/s/E1jHJPhuY9KKrVR93y_y9A)
+- 英国史第 3 期：[《英国法治传统与议会制度的演进》](https://mp.weixin.qq.com/s/OT-csxlZ8dtMM_SbOvtrfQ)
+- 英国史第 2 期：[《丹麦人和诺曼人征服下的英格兰》](https://mp.weixin.qq.com/s/CLGPnxQgUbmmXwfuidzICw)
+- 英国史第 1 期：[《英格兰的诞生》](https://mp.weixin.qq.com/s/PlmFszptlT8HhneLIS4ODg)
 
 </details>
 
